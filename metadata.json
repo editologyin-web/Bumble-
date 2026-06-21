@@ -1,0 +1,6 @@
+{
+  "name": "Bumble Wash Franchise Acquisition System",
+  "description": "Bumble Wash Franchise Acquisition System - High-converting automated lead qualification, dashboard, and conversion system.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
